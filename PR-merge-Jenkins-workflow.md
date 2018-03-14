@@ -1,4 +1,4 @@
-When any PR get merged into fabric8-tenant-jenkins repository following course of action get executed through the automated release process
+When PR get merged into fabric8-tenant-jenkins repository following course of action get executed through the automated release process
 
 1) Release a new version of fabric8-tenant-jenkins : [jenkins job](https://jenkins.cd.test.fabric8.io/job/fabric8-services/job/fabric8-tenant-jenkins/job/master/) 
 2) Update the fabirc8-tenant with a new fabric8-tenant-jenkins version : [jenkins job](https://jenkins.cd.test.fabric8.io/job/fabric8-services/job/fabric8-tenant/job/master/)
